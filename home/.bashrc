@@ -146,6 +146,8 @@ alias update-grub='sudo grub-mkconfig -o /boot/grub/grub.cfg'
 #PS1='[\u@\h \W]\$ '
 PS1='[\[\e[34m\]\u@\h \[\e[94;1m\]\W\[\e[0m\]]\$ '
 
+[[ -f /usr/share/doc/pkgfile/command-not-found.bash ]] && source /usr/share/doc/pkgfile/command-not-found.bash
+
 # Bash completions
 . <(asdf completion bash)
 
