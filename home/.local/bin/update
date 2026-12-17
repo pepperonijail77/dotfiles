@@ -1,6 +1,7 @@
 #!/usr/bin/bash
 
 yay -Syu --noconfirm
+rpak self-update -y
 rpak update -uy
 for tool in $(asdf plugin list); do
 	asdf install "${tool}" latest;
